@@ -77,6 +77,22 @@ A dashboard application featuring reusable components, responsive layouts, data 
 ## 🌍 Open Source Contributions
 
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
+- **[feat(my-recipes): implement CRUD operations and AsyncStorage integrat…](https://github.com/sulimanshams/FoodRecipProject/pull/8)**
+  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
+- **[feat(custom-recipe): implement image, top buttons, and content layout…](https://github.com/sulimanshams/FoodRecipProject/pull/7)**
+  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
+- **[feat(form): implement saverecipe with AsyncStorage in RecipesFormScreen](https://github.com/sulimanshams/FoodRecipProject/pull/6)**
+  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
+- **[feat(favorites): add back button and FlatList to FavoriteScreen](https://github.com/sulimanshams/FoodRecipProject/pull/5)**
+  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
+- **[feat(redux): implement toggleFavorite reducer in favoritesSlice](https://github.com/sulimanshams/FoodRecipProject/pull/4)**
+  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
+- **[feat(detail): implement RecipeDetailScreen layout, ingredients, and i…](https://github.com/sulimanshams/FoodRecipProject/pull/3)**
+  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
+- **[feat(recipes): render two-column recipe grid and article cards](https://github.com/sulimanshams/FoodRecipProject/pull/2)**
+  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
+- **[feat(home): pass props to Categories and Recipe components](https://github.com/sulimanshams/FoodRecipProject/pull/1)**
+  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
 - **[Use shared Avatar in comparison table and remove unnecessary imports](https://github.com/O2sa/DevImpact/pull/267)**
   - `O2sa/DevImpact` · Pull Request · 2026-10-24 · Merged
 - **[remove unnecessary imports](https://github.com/sulimanshams/DevImpact-solve-avatar-issue/pull/2)**
