@@ -77,6 +77,10 @@ A dashboard application featuring reusable components, responsive layouts, data 
 ## 🌍 Open Source Contributions
 
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
+- **[add BackButton component and import it in ContactUsScreen](https://github.com/sulimanshams/UI-Mastring/pull/2)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-11 · Merged
+- **[(feet)user avatar created](https://github.com/sulimanshams/UI-Mastring/pull/1)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-11 · Merged
 - **[feat(my-recipes): implement CRUD operations and AsyncStorage integrat…](https://github.com/sulimanshams/FoodRecipProject/pull/8)**
   - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
 - **[feat(custom-recipe): implement image, top buttons, and content layout…](https://github.com/sulimanshams/FoodRecipProject/pull/7)**
