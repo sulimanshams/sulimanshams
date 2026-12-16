@@ -77,6 +77,14 @@ A dashboard application featuring reusable components, responsive layouts, data 
 ## 🌍 Open Source Contributions
 
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
+- **[flat list and rows added](https://github.com/sulimanshams/UI-Mastring/pull/8)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
+- **[Image card is done.](https://github.com/sulimanshams/UI-Mastring/pull/7)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
+- **[tabs added](https://github.com/sulimanshams/UI-Mastring/pull/6)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
+- **[screen title and subtitle added](https://github.com/sulimanshams/UI-Mastring/pull/5)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
 - **[icons Added](https://github.com/sulimanshams/UI-Mastring/pull/4)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-15 · Merged
 - **[social secion added](https://github.com/sulimanshams/UI-Mastring/pull/3)**
@@ -109,14 +117,6 @@ A dashboard application featuring reusable components, responsive layouts, data 
   - `O2sa/DevImpact` · Pull Request · 2026-10-23 · Closed
 - **[fix: use shared Avatar in comparison table](https://github.com/sulimanshams/DevImpact-solve-avatar-issue/pull/1)**
   - `sulimanshams/DevImpact-solve-avatar-issue` · Pull Request · 2026-10-23 · Merged
-- **[add persistent dark/light theme toggle and improve light mode readability](https://github.com/Rafiaminhaj/devpulse-ai/pull/11)**
-  - `Rafiaminhaj/devpulse-ai` · Pull Request · 2026-10-13 · Merged
-- **[feat(ui): add persistent dark/light theme toggle and improve light mo…](https://github.com/sulimanshams/devpulse-ai/pull/2)**
-  - `sulimanshams/devpulse-ai` · Pull Request · 2026-10-13 · Merged
-- **[feat: add dark and light theme toggle](https://github.com/sulimanshams/devpulse-ai/pull/1)**
-  - `sulimanshams/devpulse-ai` · Pull Request · 2026-10-12 · Merged
-- **[feat: add dark and light theme toggle](https://github.com/Rafiaminhaj/devpulse-ai/pull/6)**
-  - `Rafiaminhaj/devpulse-ai` · Pull Request · 2026-10-12 · Closed
 <!-- OPEN_SOURCE_CONTRIBUTIONS:END -->
 
 ---
