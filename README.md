@@ -77,6 +77,16 @@ A dashboard application featuring reusable components, responsive layouts, data 
 ## 🌍 Open Source Contributions
 
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
+- **[Payment List added](https://github.com/sulimanshams/UI-Mastring/pull/13)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-18 · Merged
+- **[payment method selected style added](https://github.com/sulimanshams/UI-Mastring/pull/12)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-18 · Merged
+- **[Payment Card added](https://github.com/sulimanshams/UI-Mastring/pull/11)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-18 · Merged
+- **[now i have just add header](https://github.com/sulimanshams/UI-Mastring/pull/10)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-17 · Merged
+- **[meditation screen is done.](https://github.com/sulimanshams/UI-Mastring/pull/9)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-17 · Merged
 - **[flat list and rows added](https://github.com/sulimanshams/UI-Mastring/pull/8)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
 - **[Image card is done.](https://github.com/sulimanshams/UI-Mastring/pull/7)**
@@ -107,16 +117,6 @@ A dashboard application featuring reusable components, responsive layouts, data 
   - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
 - **[feat(recipes): render two-column recipe grid and article cards](https://github.com/sulimanshams/FoodRecipProject/pull/2)**
   - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
-- **[feat(home): pass props to Categories and Recipe components](https://github.com/sulimanshams/FoodRecipProject/pull/1)**
-  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
-- **[Use shared Avatar in comparison table and remove unnecessary imports](https://github.com/O2sa/DevImpact/pull/267)**
-  - `O2sa/DevImpact` · Pull Request · 2026-10-24 · Merged
-- **[remove unnecessary imports](https://github.com/sulimanshams/DevImpact-solve-avatar-issue/pull/2)**
-  - `sulimanshams/DevImpact-solve-avatar-issue` · Pull Request · 2026-10-24 · Merged
-- **[fix: use shared Avatar in comparison table](https://github.com/O2sa/DevImpact/pull/264)**
-  - `O2sa/DevImpact` · Pull Request · 2026-10-23 · Closed
-- **[fix: use shared Avatar in comparison table](https://github.com/sulimanshams/DevImpact-solve-avatar-issue/pull/1)**
-  - `sulimanshams/DevImpact-solve-avatar-issue` · Pull Request · 2026-10-23 · Merged
 <!-- OPEN_SOURCE_CONTRIBUTIONS:END -->
 
 ---
