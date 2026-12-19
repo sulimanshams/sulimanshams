@@ -77,6 +77,12 @@ A dashboard application featuring reusable components, responsive layouts, data 
 ## 🌍 Open Source Contributions
 
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
+- **[Payment screen](https://github.com/sulimanshams/UI-Mastring/pull/16)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-18 · Merged
+- **[Added Button Added](https://github.com/sulimanshams/UI-Mastring/pull/15)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-18 · Merged
+- **[Bank Card Box added](https://github.com/sulimanshams/UI-Mastring/pull/14)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-18 · Merged
 - **[Payment List added](https://github.com/sulimanshams/UI-Mastring/pull/13)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-18 · Merged
 - **[payment method selected style added](https://github.com/sulimanshams/UI-Mastring/pull/12)**
@@ -110,12 +116,6 @@ A dashboard application featuring reusable components, responsive layouts, data 
 - **[feat(form): implement saverecipe with AsyncStorage in RecipesFormScreen](https://github.com/sulimanshams/FoodRecipProject/pull/6)**
   - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
 - **[feat(favorites): add back button and FlatList to FavoriteScreen](https://github.com/sulimanshams/FoodRecipProject/pull/5)**
-  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
-- **[feat(redux): implement toggleFavorite reducer in favoritesSlice](https://github.com/sulimanshams/FoodRecipProject/pull/4)**
-  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
-- **[feat(detail): implement RecipeDetailScreen layout, ingredients, and i…](https://github.com/sulimanshams/FoodRecipProject/pull/3)**
-  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
-- **[feat(recipes): render two-column recipe grid and article cards](https://github.com/sulimanshams/FoodRecipProject/pull/2)**
   - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
 <!-- OPEN_SOURCE_CONTRIBUTIONS:END -->
 
