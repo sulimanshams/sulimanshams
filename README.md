@@ -77,6 +77,10 @@ A dashboard application featuring reusable components, responsive layouts, data 
 ## 🌍 Open Source Contributions
 
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
+- **[login page added](https://github.com/sulimanshams/UI-Mastring/pull/18)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-19 · Merged
+- **[splash screen and splash icon added](https://github.com/sulimanshams/UI-Mastring/pull/17)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-19 · Merged
 - **[Payment screen](https://github.com/sulimanshams/UI-Mastring/pull/16)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-18 · Merged
 - **[Added Button Added](https://github.com/sulimanshams/UI-Mastring/pull/15)**
@@ -112,10 +116,6 @@ A dashboard application featuring reusable components, responsive layouts, data 
 - **[feat(my-recipes): implement CRUD operations and AsyncStorage integrat…](https://github.com/sulimanshams/FoodRecipProject/pull/8)**
   - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
 - **[feat(custom-recipe): implement image, top buttons, and content layout…](https://github.com/sulimanshams/FoodRecipProject/pull/7)**
-  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
-- **[feat(form): implement saverecipe with AsyncStorage in RecipesFormScreen](https://github.com/sulimanshams/FoodRecipProject/pull/6)**
-  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
-- **[feat(favorites): add back button and FlatList to FavoriteScreen](https://github.com/sulimanshams/FoodRecipProject/pull/5)**
   - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
 <!-- OPEN_SOURCE_CONTRIBUTIONS:END -->
 
