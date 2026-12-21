@@ -77,6 +77,18 @@ A dashboard application featuring reusable components, responsive layouts, data 
 ## 🌍 Open Source Contributions
 
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
+- **[signin page is done](https://github.com/sulimanshams/UI-Mastring/pull/24)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-21 · Merged
+- **[login button is done](https://github.com/sulimanshams/UI-Mastring/pull/23)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-21 · Merged
+- **[inputs styles added and are done](https://github.com/sulimanshams/UI-Mastring/pull/22)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-21 · Merged
+- **[user svg icon added](https://github.com/sulimanshams/UI-Mastring/pull/21)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-20 · Merged
+- **[text style added](https://github.com/sulimanshams/UI-Mastring/pull/20)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-20 · Merged
+- **[forget password added](https://github.com/sulimanshams/UI-Mastring/pull/19)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-20 · Merged
 - **[login page added](https://github.com/sulimanshams/UI-Mastring/pull/18)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-19 · Merged
 - **[splash screen and splash icon added](https://github.com/sulimanshams/UI-Mastring/pull/17)**
@@ -105,18 +117,6 @@ A dashboard application featuring reusable components, responsive layouts, data 
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
 - **[screen title and subtitle added](https://github.com/sulimanshams/UI-Mastring/pull/5)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
-- **[icons Added](https://github.com/sulimanshams/UI-Mastring/pull/4)**
-  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-15 · Merged
-- **[social secion added](https://github.com/sulimanshams/UI-Mastring/pull/3)**
-  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-15 · Merged
-- **[add BackButton component and import it in ContactUsScreen](https://github.com/sulimanshams/UI-Mastring/pull/2)**
-  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-11 · Merged
-- **[(feet)user avatar created](https://github.com/sulimanshams/UI-Mastring/pull/1)**
-  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-11 · Merged
-- **[feat(my-recipes): implement CRUD operations and AsyncStorage integrat…](https://github.com/sulimanshams/FoodRecipProject/pull/8)**
-  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
-- **[feat(custom-recipe): implement image, top buttons, and content layout…](https://github.com/sulimanshams/FoodRecipProject/pull/7)**
-  - `sulimanshams/FoodRecipProject` · Pull Request · 2026-12-04 · Merged
 <!-- OPEN_SOURCE_CONTRIBUTIONS:END -->
 
 ---
