@@ -77,6 +77,8 @@ A dashboard application featuring reusable components, responsive layouts, data 
 ## 🌍 Open Source Contributions
 
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
+- **[Get Started Screen added](https://github.com/sulimanshams/UI-Mastring/pull/25)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-22 · Merged
 - **[signin page is done](https://github.com/sulimanshams/UI-Mastring/pull/24)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-21 · Merged
 - **[login button is done](https://github.com/sulimanshams/UI-Mastring/pull/23)**
@@ -114,8 +116,6 @@ A dashboard application featuring reusable components, responsive layouts, data 
 - **[Image card is done.](https://github.com/sulimanshams/UI-Mastring/pull/7)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
 - **[tabs added](https://github.com/sulimanshams/UI-Mastring/pull/6)**
-  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
-- **[screen title and subtitle added](https://github.com/sulimanshams/UI-Mastring/pull/5)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
 <!-- OPEN_SOURCE_CONTRIBUTIONS:END -->
 
