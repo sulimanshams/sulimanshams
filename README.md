@@ -77,6 +77,12 @@ A dashboard application featuring reusable components, responsive layouts, data 
 ## 🌍 Open Source Contributions
 
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
+- **[i have changed navigation to button navigation](https://github.com/sulimanshams/UI-Mastring/pull/28)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-24 · Merged
+- **[i have add a stack navigation](https://github.com/sulimanshams/UI-Mastring/pull/27)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-24 · Merged
+- **[get started screen is done](https://github.com/sulimanshams/UI-Mastring/pull/26)**
+  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-23 · Merged
 - **[Get Started Screen added](https://github.com/sulimanshams/UI-Mastring/pull/25)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-22 · Merged
 - **[signin page is done](https://github.com/sulimanshams/UI-Mastring/pull/24)**
@@ -111,12 +117,6 @@ A dashboard application featuring reusable components, responsive layouts, data 
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-17 · Merged
 - **[meditation screen is done.](https://github.com/sulimanshams/UI-Mastring/pull/9)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-17 · Merged
-- **[flat list and rows added](https://github.com/sulimanshams/UI-Mastring/pull/8)**
-  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
-- **[Image card is done.](https://github.com/sulimanshams/UI-Mastring/pull/7)**
-  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
-- **[tabs added](https://github.com/sulimanshams/UI-Mastring/pull/6)**
-  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-16 · Merged
 <!-- OPEN_SOURCE_CONTRIBUTIONS:END -->
 
 ---
