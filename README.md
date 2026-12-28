@@ -77,6 +77,12 @@ A dashboard application featuring reusable components, responsive layouts, data 
 ## 🌍 Open Source Contributions
 
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
+- **[function are ready](https://github.com/sulimanshams/book-store-mobile-application/pull/3)**
+  - `sulimanshams/book-store-mobile-application` · Pull Request · 2026-12-27 · Merged
+- **[props added](https://github.com/sulimanshams/book-store-mobile-application/pull/2)**
+  - `sulimanshams/book-store-mobile-application` · Pull Request · 2026-12-27 · Merged
+- **[book card added](https://github.com/sulimanshams/book-store-mobile-application/pull/1)**
+  - `sulimanshams/book-store-mobile-application` · Pull Request · 2026-12-27 · Merged
 - **[i have changed navigation to button navigation](https://github.com/sulimanshams/UI-Mastring/pull/28)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-24 · Merged
 - **[i have add a stack navigation](https://github.com/sulimanshams/UI-Mastring/pull/27)**
@@ -111,12 +117,6 @@ A dashboard application featuring reusable components, responsive layouts, data 
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-18 · Merged
 - **[payment method selected style added](https://github.com/sulimanshams/UI-Mastring/pull/12)**
   - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-18 · Merged
-- **[Payment Card added](https://github.com/sulimanshams/UI-Mastring/pull/11)**
-  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-18 · Merged
-- **[now i have just add header](https://github.com/sulimanshams/UI-Mastring/pull/10)**
-  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-17 · Merged
-- **[meditation screen is done.](https://github.com/sulimanshams/UI-Mastring/pull/9)**
-  - `sulimanshams/UI-Mastring` · Pull Request · 2026-12-17 · Merged
 <!-- OPEN_SOURCE_CONTRIBUTIONS:END -->
 
 ---
